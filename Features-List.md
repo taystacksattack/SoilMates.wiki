@@ -1,0 +1,26 @@
+# Features List
+
+SoilMates, a play on "soul mates," is a website clone of Stack Overflow, allowing users to collect soil data, makes posts regarding their soil data and farming needs, and interact with the community by receiving recommendations. Recommendations are upvoted by the community if they are support the farmer. 
+
+## 1. New account creation, log in, log out, and guest/demo login
+  * Users can sign up, log in, and log out.
+  * Users can use a demo login to try the site.
+  * Users can't use certain features without logging in (like posting and commenting).
+  * Logged in users are directed to their home feed where posts made by other users are shown.
+  * Logged out users are directed to a splash page asking them to login again.
+
+## 2. Soil Data
+  * Logged in users can request soil data by inputting latitude and longitude.
+  * Logged in users can store and view the data later.
+  * Logged in users can post the data if they so choose.
+
+## 3. Posts
+  * Logged in users can submit posts with or without the soil data.
+  * Logged in users can edit and delete their own posts.
+  * Logged in users can view a main feed, or a feed of their posts.
+
+## 4. Recommendations
+  * Logged in users can view the recommendations on their post and the posts of their peers.
+  * Logged in users can make recommendations on the posts to support the community with their expertise and input.
+  * Logged in users can edit and delete their own recommendations, or if it is their post, they can delete recommendations.
+ 
