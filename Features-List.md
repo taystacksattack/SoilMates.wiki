@@ -23,4 +23,13 @@ SoilMates, a play on "soul mates," is a website clone of Stack Overflow, allowin
   * Logged in users can view the recommendations on their post and the posts of their peers.
   * Logged in users can make recommendations on the posts to support the community with their expertise and input.
   * Logged in users can edit and delete their own recommendations, or if it is their post, they can delete recommendations.
+
+## 5. Votes
+  * Logged in users can upvote recommendations with which they agree.
+  * Logged in users can make rescind their vote if they clicked on accident.
+
+## 6. Comments
+  * Logged in users can view the comments on their recommendations and the recommendations of their peers.
+  * Logged in users can make comments on the recommendations to respond to specific recommendations.
+  * Logged in users can edit and delete their own comments, or if it is their own recommendation or post, they can delete the comment.
  
