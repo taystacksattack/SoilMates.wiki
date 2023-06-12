@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Soil Data
+## Soil Data (Partial CRUD, no update)
 
 ### New Soil Data
 
@@ -61,13 +61,13 @@
 
 * As a logged in user, I want to be able to delete my soil data.
   * While on the soil data page:
-    * I can delete any soil sample.
+    * I can delete any of my soil samples.
       * So that I can easily organize my data.
   * When I click delete:  
     * I would like the website to ask me if I would like to delete the soil data.
       * So that I can verify if I really want to delete the data and minimize accidental deletions.
 
-## Posts
+## Posts (full CRUD)
 
 ### New Post
 
@@ -98,48 +98,49 @@
 
 * As a logged in user, I want to be able to delete my posts.
   * While on the soil data page:
-    * I can delete any post.
+    * I can delete of my posts
       * So that I can easily organize my data.
   * When I click delete:  
     * I would like the website to ask me if I would like to delete the post and the soil data or just the post.
       * So that I can keep the data if I'd like, but remove the post if it no longer adheres to reasonable community standards (i.e. overrun by bots).
 
-## Recommendations
+## Recommendations (full CRUD)
 
 ### New Recommendation
 
 * As a logged in user, I want to make a recommendation on a post if I think I have valuable input.
   * While on the post's page:
-    * I can can post my recommendations and input.
+    * I can can post my recommendations and input
       * So that I can support other users in their scientific of agricultural endeavors. 
   * When I input invalid data in the form (outside minimum or maximum character lengths):
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-### Read Posts
+### Read recommendations
 
-* As a logged in user, I want to be able to view my posts.
-  * While on the soil data feed:
-    * I can view the list of every soil sample fetch made and their associated posts.
-      * So that I can verify if I've received any responses.
+* As a logged in user, I want to be able to view recommendations made by other users.
+  * While on the post's page:
+    * I can view the list of recommendations of other users.
+      * So that I can verify if my response may be redundant with other users' prior input, and would merely require a comment instead.
 
-### Update Posts
+### Update recommendation
 
-* As a logged in user, I want to be able to update my posts.
-  * While on the soil data feed:
+* As a logged in user, I want to be able to update my recommendations.
+  * While on the post's page:
     * I can click on the update button which brings up a modal, allowing me to adjust my input.
-      * So that I can change my post if I've made a typo or wish to elaborate on a particular soil sample.
+      * So that I can change my recommendation if I've made a typo or wish to elaborate on my recommendation further.
 
 
-### Delete Posts
+### Delete Recommendation
 
-* As a logged in user, I want to be able to delete my posts.
-  * While on the soil data page:
-    * I can delete any post.
-      * So that I can easily organize my data.
+* As a logged in user, I want to be able to delete my recommendation.
+  * While on the post page:
+    * I can delete any of my recommendations.
+    * If it is my post, I can delete the recommendations of others
+      * So that I can manage my online persona and keep my post clear of unwanted activity.
   * When I click delete:  
-    * I would like the website to ask me if I would like to delete the post and the soil data or just the post.
-      * So that I can keep the data if I'd like, but remove the post if it no longer adheres to reasonable community standards (i.e. overrun by bots).
+    * I would like the website to ask me if I would like to delete the recommendation.
+      * So that I have an opportunity to keep the recommendation if I'd like, or if I accidentally clicked the delete button. 
 
 
 
